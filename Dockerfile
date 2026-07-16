@@ -1,5 +1,5 @@
 # Step 1 — Builder
-FROM maven:3.9-eclipse-temurin-21 AS builder
+FROM maven:3.9-eclipse-temurin-25 AS builder
 
 WORKDIR /app
 
@@ -13,7 +13,7 @@ RUN mvn clean package -DskipTests
 
 
 # Step 2 — Runtime
-FROM eclipse-temurin:21-jre-alpine
+FROM eclipse-temurin:25-jre-alpine
 
 WORKDIR /app
 
